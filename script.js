@@ -6,7 +6,7 @@ const CONTACT_API_URL =
     : "https://seu-backend.onrender.com/api/contact");
 
 const profile = {
-  name: "Juliano",
+  name: "Juliano Rafael de Oliveira Hauari",
   role: "Analista de Sistemas e Engenheiro de Software",
   introBullets: [
     {
@@ -199,10 +199,6 @@ app.innerHTML = `
               )
               .join("")}
           </ul>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="#projetos">Ver projetos</a>
-            <a class="btn btn-secondary" href="#contato">Entrar em contato</a>
-          </div>
         </div>
 
         <figure class="hero-card" aria-label="Foto de perfil">
@@ -339,16 +335,7 @@ app.innerHTML = `
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="container footer-inner">
-      <span>© ${new Date().getFullYear()} Juliano — Maringá, PR</span>
-      <div class="footer-links">
-        <a href="https://github.com/judesune" target="_blank" rel="noopener">GitHub</a>
-        <a href="mailto:${profile.email}">E-mail</a>
-        <a href="#inicio">Topo ↑</a>
-      </div>
-    </div>
-  </footer>
+  <footer class="footer" aria-hidden="true"></footer>
 `;
 
 const menuBtn = document.getElementById("menu-btn");
